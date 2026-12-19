@@ -1,0 +1,34 @@
+{
+  "name": "grok-eval-lite",
+  "version": "1.0.0",
+  "description": "Lightweight CLI tool for running prompt regression tests defined in evals.yaml against xAI's Grok API",
+  "type": "module",
+  "bin": {
+    "grok-eval-lite": "./bin/grok-eval-lite.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "eval": "node ./bin/grok-eval-lite.js",
+    "eval:stub": "node ./bin/grok-eval-lite.js --stub"
+  },
+  "keywords": [
+    "xai",
+    "grok",
+    "llm-eval",
+    "prompt-testing",
+    "regression-testing",
+    "cli",
+    "ci"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}
